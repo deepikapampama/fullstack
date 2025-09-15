@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photo Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+    .gallery a {
+      text-decoration: none;
+      color: inherit;
+    }
+    .gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Team Photo Gallery</h1>
+
+  <div class="gallery">
+    <a href="profile1.html">
+      <img src="images/user1.jpg" alt="User 1">
+    </a>
+    <a href="profile2.html">
+      <img src="images/user2.jpg" alt="User 2">
+    </a>
+    <a href="profile3.html">
+      <img src="images/user3.jpg" alt="User 3">
+    </a>
+    <a href="profile4.html">
+      <img src="images/user4.jpg" alt="User
